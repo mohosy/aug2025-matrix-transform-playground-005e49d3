@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrix Transform Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Matrix Transform Playground</h1>
+    <p>Apply chained 2D affine transforms to a shape and inspect the matrix math.</p>
+
+    <section class="controls">
+      <label>Translate X
+        <input id="tx" type="range" min="-200" max="200" value="20" />
+      </label>
+      <label>Translate Y
+        <input id="ty" type="range" min="-200" max="200" value="-10" />
+      </label>
+      <label>Scale X
+        <input id="sx" type="range" min="20" max="250" value="120" />
+      </label>
+      <label>Scale Y
+        <input id="sy" type="range" min="20" max="250" value="100" />
+      </label>
+      <label>Rotate (deg)
+        <input id="rot" type="range" min="-180" max="180" value="20" />
+      </label>
+      <label>Shear X
+        <input id="shx" type="range" min="-100" max="100" value="15" />
+      </label>
+      <button id="reset">reset</button>
+      <button id="random">randomize</button>
+    </section>
+
+    <canvas id="canvas" width="920" height="420"></canvas>
+
+    <section class="card">
+      <h2>Combined Matrix</h2>
+      <pre id="matrix"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
