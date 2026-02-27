@@ -12,3 +12,5 @@ Interactive 2D affine transformation sandbox with matrix composition.
 ## Run
 
 Open `index.html` in a browser.
+
+Review burst seed PR (2026-02-27).
